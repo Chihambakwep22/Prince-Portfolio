@@ -134,7 +134,6 @@ function App() {
       <section className="section-block contact-block" id="contact">
         <div>
           <p className="eyebrow">Contact</p>
-          <h2>Let’s talk about your next project.</h2>
           <p>
             WhatsApp: <a href="https://wa.me/263782200476" target="_blank" rel="noreferrer">+263 78 220 0476</a>
             <br />
