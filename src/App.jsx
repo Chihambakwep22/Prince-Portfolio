@@ -1,4 +1,4 @@
-import profileImage from '../profile.png'
+import profileImage from '../me.png'
 import './App.css'
 
 const projectLinks = [

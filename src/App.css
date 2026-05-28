@@ -317,8 +317,7 @@
     padding: 16px 0 40px;
   }
 
-  .project-grid,
-  .contact-block {
+  .project-grid {
     grid-template-columns: 1fr;
   }
 
@@ -350,7 +349,74 @@
     grid-template-columns: 1fr;
   }
 
+  .contact-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .contact-actions .button {
+    width: 100%;
+  }
+
   .contact-block {
+    flex-direction: column;
     align-items: start;
+  }
+
+  .project-topline {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 600px) {
+  .page-shell {
+    width: min(100% - 14px, 1180px);
+    padding: 10px 0 28px;
+  }
+
+  .hero-copy,
+  .section-block,
+  .contact-block {
+    padding: 16px;
+    border-radius: 18px;
+  }
+
+  .profile-strip {
+    padding: 14px;
+  }
+
+  .avatar {
+    width: min(200px, 78vw);
+    height: min(200px, 78vw);
+    border-radius: 22px;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(1.95rem, 9vw, 2.8rem);
+    line-height: 1.06;
+  }
+
+  .section-heading h2,
+  .info-panel h2,
+  .contact-block h2 {
+    font-size: clamp(1.4rem, 7vw, 2rem);
+  }
+
+  .project-card {
+    padding: 18px;
+    min-height: auto;
+  }
+
+  .tag-list li,
+  .stack-cloud span {
+    min-height: 30px;
+    font-size: 0.82rem;
+  }
+
+  .button {
+    width: 100%;
   }
 }
